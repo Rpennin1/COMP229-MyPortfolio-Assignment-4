@@ -16,6 +16,16 @@ export default function About() {
                    <br /> <br />
                   I enjoy creating things that are both functional and visually appealing, whether that means designing a website, developing a program, or finding creative solutions to technical problems. As I continue learning and building my portfolio, my goal is to grow into a software developer and eventually work in the technology industry or build a business of my own.
 
+<p>
+    Through my academic projects, I have also gained experience
+    working with full-stack applications, database management,
+    software testing, and application deployment. These experiences
+    have helped me become more confident in problem-solving and
+    strengthened my interest in learning new technologies. I look
+    forward to continuing to develop my skills and applying what
+    I learn to real-world projects.
+</p>
+
              </p>
 {/* The link to my resume. */}
              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="button"> View my Resume </a>
