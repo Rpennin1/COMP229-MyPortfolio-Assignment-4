@@ -21,8 +21,10 @@ const router = express.Router();
 router.get("/", getAllContacts);
 router.get("/:id", getContactById);
 
-// Only Admins can make changes.
-router.post("/", requireSignin, requireAdmin, createContact);
+// Everyone can submit the contact form.
+router.post("/", createContact);
+
+// Only Admins can make changes to existing contacts.
 router.put("/:id", requireSignin, requireAdmin, updateContact);
 router.delete("/:id", requireSignin, requireAdmin, deleteContact);
 router.delete("/", requireSignin, requireAdmin, deleteAllContacts);
